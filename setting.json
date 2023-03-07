@@ -1,0 +1,14 @@
+{
+  "url": "http://khms0.google.com/kh/v=893?&x={x}&y={y}&z={z}",
+  "proxies": {
+    "http": "http://127.0.0.1:7890",
+    "https": "http://127.0.0.1:7890"
+  },
+  "shapefile": ".\\GF2图幅索引\\GF2图幅索引.shp",
+  "encoding": "ISO8859-1",
+  "startlevel": 10,
+  "endlevel": 10,
+  "src": 4326,
+  "proj": "C:\\Users\\wxb\\AppData\\Roaming\\Python\\Python39\\site-packages\\osgeo\\data\\proj",
+  "revolution": 10
+}
