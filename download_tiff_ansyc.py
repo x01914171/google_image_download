@@ -273,20 +273,23 @@ if __name__ == '__main__':
     # # 设置名称和范围
     info = ReadShp(setting['shapefile'])
     n = 1
+    time_start = time.time()  # 记录开始时间
     for z in range(setting['startlevel'],setting['endlevel']+1):
-        mkdir('.\\GF2-google-image\\' + z)
+        mkdir('.\\GF2-google-image\\' + str(z))
         for i in info:
             # 影像下载
-            time_start = time.time()  # 记录开始时间
-            print('当前进度:{n}，总影像数目：{lens}'.format(n=n, lens=len(info)))
+            print('当前层级：{z}当前进度:{n}，总影像数目：{lens}'.format(z=z,n=n, lens=len(info)))
             path = '.\\GF2-google\\' + i[0]
             mkdir(path)
             core(path, (i[1][0], i[1][1]), (i[1][2], i[1][3]), z=z)  # 调整下载级别
-            registration(path + '\\merge.tif', '.\\GF2-google-image\\'+z + i[0] + '.tif', (i[1][0], i[1][1]),
+            registration(path + '\\merge.tif', '.\\GF2-google-image\\'+str(z)+'\\' + i[0] + '.tif', (i[1][0], i[1][1]),
                          (i[1][2], i[1][3]), setting['revolution'], setting['revolution'], i[0], setting['src'])
             time_end = time.time()
-            print(time_end - time_start)
+            n+=1
+        n = 1
+    print("共花费{s}秒".format(s=str(time_end - time_start)))
     if os.path.isdir('memory'):shutil.rmtree('memory')
+
 
 
 
