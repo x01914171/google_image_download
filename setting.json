@@ -10,5 +10,8 @@
   "endlevel": 10,
   "src": 4326,
   "proj": "C:\\Users\\wxb\\AppData\\Roaming\\Python\\Python39\\site-packages\\osgeo\\data\\proj",
-  "revolution": 10
+  "revolution": 10,
+  "outputPath": "GF2-google-image",
+  "tilePath": "GF2-google"
+
 }
