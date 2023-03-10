@@ -196,7 +196,7 @@ if __name__ == '__main__':
     if os.path.isdir('memory'):shutil.rmtree('memory')
     initSetting()
     # 存在多个版本投影相关proj文件，需要进行指定
-    os.environ['PROJ_LIB'] = setting['proj']
+    if(setting['proj']):os.environ['PROJ_LIB'] = setting['proj']
     # # 设置名称和范围
     info = ReadShp(setting['shapefile'])
     n = 1
