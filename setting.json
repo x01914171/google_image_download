@@ -6,7 +6,7 @@
   },
   "shapefile": ".\\GF2图幅索引\\GF2图幅索引.shp",
   "encoding": "ISO8859-1",
-  "startlevel": 10,
+  "startlevel": 9,
   "endlevel": 10,
   "src": 4326,
   "proj": "C:\\Users\\wxb\\AppData\\Roaming\\Python\\Python39\\site-packages\\osgeo\\data\\proj",
